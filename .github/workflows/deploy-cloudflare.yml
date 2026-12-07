@@ -19,6 +19,8 @@ jobs:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
       - uses: actions/checkout@v4
+      - name: Deal category pages are up to date
+        run: python3 scripts/build_deal_pages.py --check
       - name: Check secrets
         id: check
         run: |
