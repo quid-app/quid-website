@@ -54,17 +54,7 @@ CATEGORIES = [
         "description": "Laptops, accessories, VPN protection and phone plans for international students studying in the UK.",
         "intro": "Studying in the UK usually means a laptop you rely on every day, a phone plan that works from day one, and a lot of time on public Wi-Fi in "
                  "libraries, halls and cafés. These are the tech, security and phone offers we list for international students.",
-        "sections": [("Tech and security", ["samsung-uk", "logitech", "nordvpn"]), ("Phones and plans", ["o2"])],
-    },
-    {
-        "slug": "banking", "h1": "Banking for international students",
-        "title": "Bank accounts for international students in the UK | Quid",
-        "description": "How Quid helps international students open a UK bank account, including accounts that work without a UK credit history.",
-        "intro": "Opening a UK bank account is often the hardest early task for an international student: many banks ask for proof of a UK address or a "
-                 "credit history you do not have yet. The Quid app lists accounts that work for students without UK credit history, and explains what each "
-                 "one asks for. Banking offers are shown inside the app rather than on this page.",
-        "sections": [],
-        "inapp": True,
+        "sections": [("Laptops, accessories and security", ["samsung-uk", "acer", "logitech", "nordvpn"]), ("Phones and plans", ["o2"])],
     },
     {
         "slug": "travel", "h1": "Travel deals",
@@ -77,13 +67,21 @@ CATEGORIES = [
                      ("Travel eSIMs: Airalo and Saily", ["airalo", "saily"])],
     },
     {
+        "slug": "fitness", "h1": "Health and fitness deals",
+        "title": "Health and fitness deals for international students in the UK | Quid",
+        "description": "Vitamins, protein and supplements for international students in the UK, including Holland & Barrett and Myprotein.",
+        "intro": "University gyms and sports clubs are one of the easiest ways to meet people in your first term, and shorter UK winter days are when a lot of "
+                 "students start thinking about vitamins. These are the health stores and sports nutrition brands we list for international students.",
+        "sections": [(None, ["holland-and-barrett", "myprotein", "optimum-nutrition"])],
+    },
+    {
         "slug": "food", "h1": "Food and going out",
         "title": "Food and going out for international students in the UK | Quid",
-        "description": "Ways for international students in the UK to spend less on food, from surplus-food apps to supermarket loyalty cards, plus theatre tickets.",
+        "description": "Food and going out for international students in the UK: Deliveroo, surplus-food apps, supermarket loyalty cards and theatre tickets.",
         "intro": "Food is one of the biggest weekly costs for students in the UK, and one of the easiest to bring down. Surplus-food apps and supermarket "
-                 "loyalty cards are free to use and save money every week. None of the food links on this page are partner links. For nights out, "
+                 "loyalty cards are free to use and save money every week. The surplus-food and supermarket links on this page are not partner links. For nights out, "
                  "Theatre Tickets Direct sells tickets for London and touring shows.",
-        "sections": [("Food", ["too-good-to-go", "tesco-clubcard", "olio"]), ("Going out", ["theatre-tickets-direct"])],
+        "sections": [("Takeaway", ["deliveroo"]), ("Spend less on food", ["too-good-to-go", "tesco-clubcard", "olio"]), ("Going out", ["theatre-tickets-direct"])],
     },
     {
         "slug": "fashion", "h1": "Fashion deals",
@@ -94,12 +92,14 @@ CATEGORIES = [
         "sections": [(None, ["new-look"])],
     },
     {
-        "slug": "fitness", "h1": "Fitness and nutrition deals",
-        "title": "Fitness and nutrition deals for international students in the UK | Quid",
-        "description": "Protein, supplements and sports nutrition for international students in the UK, including Myprotein.",
-        "intro": "University gyms and sports clubs are one of the easiest ways to meet people in your first term. If you train regularly, these are the "
-                 "sports nutrition brands we list for international students.",
-        "sections": [(None, ["myprotein", "optimum-nutrition"])],
+        "slug": "banking", "h1": "Banking for international students",
+        "title": "Bank accounts for international students in the UK | Quid",
+        "description": "How Quid helps international students open a UK bank account, including accounts that work without a UK credit history.",
+        "intro": "Opening a UK bank account is often the hardest early task for an international student: many banks ask for proof of a UK address or a "
+                 "credit history you do not have yet. The Quid app lists accounts that work for students without UK credit history, and explains what each "
+                 "one asks for. Banking offers are shown inside the app rather than on this page.",
+        "sections": [],
+        "inapp": True,
     },
 ]
 
