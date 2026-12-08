@@ -1147,6 +1147,24 @@ a.inapp svg{color:var(--lime);font-size:16px}
 .deal-link .n{justify-content:flex-start!important}
 .deal-link .n>svg{margin-left:auto}
 
+/* One type system for every deal card: name, offer text, primary button, secondary link, code row, disclosure */
+.deal-link .n,.deal-feature .brand{font:600 17px/1.3 var(--body);letter-spacing:0;text-transform:none;color:var(--fg)}
+.deal-link .d,.deal-link .promo,.deal-feature .offer,.deal-feature .muted{display:block;font:400 14px/1.5 var(--body);letter-spacing:0;color:var(--mut);opacity:1;margin:4px 0 0;max-width:38em}
+.deal-link .btn,.deal-feature .vlink{display:inline-flex;align-items:center;margin:12px 0 0;min-height:36px;padding:0 16px;border-radius:999px;background:var(--lime);color:var(--black);box-shadow:none;font:600 13.5px var(--body);text-decoration:none}
+.deal-feature .vlink:hover{box-shadow:none}
+.deal-feature .vlink svg{display:none}
+.deal-feature .row2{margin-top:0}
+.deal-link .disc,.deal-disc,.deal-feature .fdisc-card{display:block;font:400 12px/1.5 var(--body);color:var(--mut);margin:8px 0 0}
+.deal-disc{margin-bottom:16px}
+.deal-info{margin-top:-4px}
+.deal-info,.deal-feature summary{display:inline-block;margin:10px 0 0;font:400 13px var(--body);color:var(--mut);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.deal-feature summary::-webkit-details-marker{display:none}.deal-feature summary{list-style:none}
+.deal-info:hover,.deal-feature summary:hover{color:var(--fg)}
+.deal-feature details{margin-top:0}
+.deal-feature details p{margin-top:6px;font:400 13px/1.5 var(--body);color:var(--mut)}
+.deal-code>span,.deal-code code,.copy-code{font-size:13px}
+.deal-code{padding-top:4px}
+
 /* phones: bigger tap area on the logo, and 16px form text so iOS Safari does not zoom on focus */
 @media (max-width:760px){
   .nav .logo{position:relative}
@@ -1233,7 +1251,7 @@ gtag('js',new Date());gtag('config','G-NHKZQNR4QR',{anonymize_ip:true,send_page_
       <ul class="deal-list" data-all>
         <li data-deal="holland-and-barrett"><a href="https://prf.hn/click/camref:1100l6AxwU" target="_blank" rel="sponsored noopener" class="deal-link"><span class="n"><b class="adtag">Ad</b>Holland &amp; Barrett<svg class="i"><use href="#i-up"/></svg></span><span class="d">15% student discount</span><span class="d">Students get 15% off at Holland &amp; Barrett online, in the app and in store once verified as a student. Excludes protein products and some supplement ranges.</span><span class="btn">Shop Holland &amp; Barrett</span><span class="disc">Quid may earn a commission if you buy through this link.</span></a></li>
         <li data-deal="myprotein"><a href="https://www.awin1.com/cread.php?awinmid=3196&amp;awinaffid=3125056" target="_blank" rel="sponsored noopener" class="deal-link"><span class="n"><b class="adtag">Ad</b>Myprotein<svg class="i"><use href="#i-up"/></svg></span><span class="d">Up to 18% off at Myprotein with code MYPCHECKOUT, exclusions apply.</span><!-- Myprotein's own sale, 4-23 Dec. Only this line hides at 00:00 Europe/London on 24 Dec 2026 (GMT, so 00:00Z); the code line stays. --><span class="d promo" data-expires="2026-12-24T00:00:00Z">Plus 20% off almost everything, 4-23 December.</span><span class="disc">Quid may earn a commission if you buy through this link.</span></a>
-            <div class="deal-code"><span>Up to 18% off, exclusions apply</span><code>MYPCHECKOUT</code><button type="button" class="copy-code" data-code="MYPCHECKOUT" aria-label="Copy Myprotein code MYPCHECKOUT">Copy code</button></div></li>
+            <div class="deal-code"><span>Use code</span><code>MYPCHECKOUT</code><button type="button" class="copy-code" data-code="MYPCHECKOUT" aria-label="Copy Myprotein code MYPCHECKOUT">Copy code</button></div></li>
         <template data-flag="showOptimumNutrition"><li data-deal="optimum-nutrition"><a href="https://www.awin1.com/cread.php?awinmid=19863&amp;awinaffid=3125056" target="_blank" rel="sponsored noopener" class="deal-link"><span class="n"><b class="adtag">Ad</b>Optimum Nutrition<svg class="i"><use href="#i-up"/></svg></span><span class="d">Protein, creatine and pre-workout. Students get 16% off.</span><span class="btn">Get the student discount</span></a>
             <a class="deal-info" href="https://www.optimumnutrition.com/en-gb/pages/students" target="_blank" rel="noopener">How the student discount works</a>
             <span class="deal-disc">Quid may earn a commission if you buy through this link.</span></li></template>
