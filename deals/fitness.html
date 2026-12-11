@@ -1159,6 +1159,7 @@ a.inapp svg{color:var(--lime);font-size:16px}
 .dnote,.dnote.first,.dearn p{font:400 13px/1.5 var(--body);color:var(--mut)}
 .deal-disc{margin-bottom:16px}
 .deal-info{margin-top:-4px}
+.deal-sub{display:block;font:400 14px/1.5 var(--body);color:var(--mut);margin:-4px 0 6px;max-width:38em}
 .deal-info,.deal-feature summary{display:inline-block;margin:10px 0 0;font:400 13px var(--body);color:var(--mut);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .deal-feature summary::-webkit-details-marker{display:none}.deal-feature summary{list-style:none}
 .deal-info:hover,.deal-feature summary:hover{color:var(--fg)}
@@ -1241,7 +1242,7 @@ gtag('js',new Date());gtag('config','G-NHKZQNR4QR',{anonymize_ip:true,send_page_
   </div>
 </header>
 <main id="main">
-<script>/* Flags for content that is built but not shown yet. */ window.QUID_FLAGS={ showOptimumNutrition:true, showTechPrivacy:false };</script>
+<script>/* Flags for content that is built but not shown yet. */ window.QUID_FLAGS={ showOptimumNutrition:true, showTechPrivacy:false, showNordVPN:false };</script>
   <section class="sec vh" data-theme="dark"><div class="wrap">
     <p class="kick rev"><a href="/deals">Deals</a></p>
     <h1 class="h1 rev">Health and fitness deals</h1>
@@ -1251,12 +1252,14 @@ gtag('js',new Date());gtag('config','G-NHKZQNR4QR',{anonymize_ip:true,send_page_
   <section class="sec" data-theme="dark" style="padding-top:0"><div class="wrap cat-list">
     <article class="dcat rev" style="margin-bottom:14px">
       <ul class="deal-list" data-all>
-        <li data-deal="holland-and-barrett"><a href="https://prf.hn/click/camref:1100l6AxwU" target="_blank" rel="sponsored noopener" class="deal-link"><span class="n"><b class="adtag">Ad</b>Holland &amp; Barrett<svg class="i"><use href="#i-up"/></svg></span><span class="d">15% student discount</span><span class="d">Students get 15% off at Holland &amp; Barrett online, in the app and in store once verified as a student. Excludes protein products and some supplement ranges.</span><span class="btn">Shop Holland &amp; Barrett</span><span class="disc">Quid may earn a commission if you buy through this link.</span></a></li>
-        <li data-deal="myprotein"><a href="https://www.awin1.com/cread.php?awinmid=3196&amp;awinaffid=3125056" target="_blank" rel="sponsored noopener" class="deal-link"><span class="n"><b class="adtag">Ad</b>Myprotein<svg class="i"><use href="#i-up"/></svg></span><span class="d">Up to 18% off at Myprotein with code MYPCHECKOUT, exclusions apply.</span><!-- Myprotein's own sale, 4-23 Dec. Only this line hides at 00:00 Europe/London on 24 Dec 2026 (GMT, so 00:00Z); the code line stays. --><span class="d promo" data-expires="2026-12-24T00:00:00Z">Plus 20% off almost everything, 4-23 December.</span><span class="disc">Quid may earn a commission if you buy through this link.</span></a>
+        <li data-deal="holland-and-barrett"><a href="https://prf.hn/click/camref:1100l6AxwU" target="_blank" rel="sponsored noopener" class="deal-link"><span class="n"><b class="adtag">Ad</b>Holland &amp; Barrett<svg class="i"><use href="#i-up"/></svg></span><span class="d">15% off for students</span><span class="d">Students get 15% off at Holland &amp; Barrett online, in the app and in store. Excludes protein products and some supplement ranges.</span><span class="btn">Shop Holland &amp; Barrett</span><span class="disc">Quid may earn a commission if you buy through this link.</span></a></li>
+        <li data-deal="myprotein"><a href="https://www.awin1.com/cread.php?awinmid=3196&amp;awinaffid=3125056" target="_blank" rel="sponsored noopener" class="deal-link"><span class="n"><b class="adtag">Ad</b>Myprotein<svg class="i"><use href="#i-up"/></svg></span><span class="d">Use MYPCHECKOUT for up to 18% extra off eligible items. Exclusions apply.</span><!-- Myprotein's own sale, 4-23 Dec, shown as its own line (never a combined percentage). Only this line hides at 00:00 Europe/London on 24 Dec 2026 (GMT, so 00:00Z); the code line stays. --><span class="d promo" data-expires="2026-12-24T00:00:00Z">20% off almost everything, 4–23 December 2026.</span><span class="disc">Quid may earn a commission if you buy through this link.</span></a>
             <div class="deal-code"><span>Use code</span><code>MYPCHECKOUT</code><button type="button" class="copy-code" data-code="MYPCHECKOUT" aria-label="Copy Myprotein code MYPCHECKOUT">Copy code</button></div></li>
-        <template data-flag="showOptimumNutrition"><li data-deal="optimum-nutrition"><a href="https://www.awin1.com/cread.php?awinmid=19863&amp;awinaffid=3125056" target="_blank" rel="sponsored noopener" class="deal-link"><span class="n"><b class="adtag">Ad</b>Optimum Nutrition<svg class="i"><use href="#i-up"/></svg></span><span class="d">Protein, creatine and pre-workout. Students get 16% off.</span><span class="btn">Get the student discount</span></a>
+        <template data-flag="showOptimumNutrition"><li data-deal="optimum-nutrition"><a href="https://www.awin1.com/cread.php?awinmid=19863&amp;awinaffid=3125056" target="_blank" rel="sponsored noopener" class="deal-link"><span class="n"><b class="adtag">Ad</b>Optimum Nutrition<svg class="i"><use href="#i-up"/></svg></span><span class="d">Protein, creatine and pre-workout.</span><span class="btn">Shop Optimum Nutrition</span></a>
+            <span class="deal-sub">Verified UK students can get a code for 16% off eligible items. Exclusions apply.</span>
             <a class="deal-info" href="https://www.optimumnutrition.com/en-gb/pages/students" target="_blank" rel="noopener">How the student discount works</a>
             <span class="deal-disc">Quid may earn a commission if you buy through this link.</span></li></template>
+        <li data-deal="boots"><a href="https://www.awin1.com/cread.php?awinmid=2041&amp;awinaffid=3125056" target="_blank" rel="sponsored noopener" class="deal-link"><span class="n"><b class="adtag">Ad</b>Boots<svg class="i"><use href="#i-up"/></svg></span><span class="d">Health, beauty and everyday essentials. Check Boots' current offers online.</span><span class="btn">Shop Boots offers</span><span class="disc">Quid may earn a commission if you buy through this link.</span></a></li>
       </ul>
     </article>
     <script>document.querySelectorAll('template[data-flag]').forEach(function(t){ if((window.QUID_FLAGS||{})[t.dataset.flag]) t.replaceWith(t.content.cloneNode(true)); });</script>

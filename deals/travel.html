@@ -1159,6 +1159,7 @@ a.inapp svg{color:var(--lime);font-size:16px}
 .dnote,.dnote.first,.dearn p{font:400 13px/1.5 var(--body);color:var(--mut)}
 .deal-disc{margin-bottom:16px}
 .deal-info{margin-top:-4px}
+.deal-sub{display:block;font:400 14px/1.5 var(--body);color:var(--mut);margin:-4px 0 6px;max-width:38em}
 .deal-info,.deal-feature summary{display:inline-block;margin:10px 0 0;font:400 13px var(--body);color:var(--mut);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .deal-feature summary::-webkit-details-marker{display:none}.deal-feature summary{list-style:none}
 .deal-info:hover,.deal-feature summary:hover{color:var(--fg)}
@@ -1241,7 +1242,7 @@ gtag('js',new Date());gtag('config','G-NHKZQNR4QR',{anonymize_ip:true,send_page_
   </div>
 </header>
 <main id="main">
-<script>/* Flags for content that is built but not shown yet. */ window.QUID_FLAGS={ showOptimumNutrition:true, showTechPrivacy:false };</script>
+<script>/* Flags for content that is built but not shown yet. */ window.QUID_FLAGS={ showOptimumNutrition:true, showTechPrivacy:false, showNordVPN:false };</script>
   <section class="sec vh" data-theme="dark"><div class="wrap">
     <p class="kick rev"><a href="/deals">Deals</a></p>
     <h1 class="h1 rev">Travel deals</h1>
@@ -1261,7 +1262,7 @@ gtag('js',new Date());gtag('config','G-NHKZQNR4QR',{anonymize_ip:true,send_page_
       <h2>Travel eSIMs: Airalo and Saily</h2>
       <ul class="deal-list" data-all>
         <li data-deal="airalo"><a href="https://airalo.pxf.io/c/8001518/1268485/15608" target="_blank" rel="sponsored noopener" class="deal-link"><span class="n"><b class="adtag">Ad</b>Airalo<svg class="i"><use href="#i-up"/></svg></span><span class="d">Travel eSIMs for new and existing customers. New Airalo users get 15% off their first eSIM with code NEWTOAIRALO15.</span><span class="disc">Quid may earn a commission if you buy through this link.</span></a><div class="deal-code"><span>Use code</span><code>NEWTOAIRALO15</code><button type="button" class="copy-code" data-code="NEWTOAIRALO15" aria-label="Copy code NEWTOAIRALO15">Copy code</button></div></li>
-        <li data-deal="saily"><a href="https://go.saily.site/aff_c?offer_id=101&amp;aff_id=17688&amp;coupon=quid" target="_blank" rel="sponsored noopener" class="deal-link"><span class="n"><b class="adtag">Ad</b>Saily<svg class="i"><use href="#i-up"/></svg></span><!-- Saily code Quid: not confirmed in writing, so no code or % is shown until Saily confirms it (the tracked link is unchanged). --><span class="d">Saily eSIM data plans. Student discount may apply.</span><span class="disc">Quid may earn a commission if you buy through this link.</span></a></li>
+        <li data-deal="saily"><a href="https://go.saily.site/aff_c?offer_id=101&amp;aff_id=17688&amp;coupon=quid" target="_blank" rel="sponsored noopener" class="deal-link"><span class="n"><b class="adtag">Ad</b>Saily<svg class="i"><use href="#i-up"/></svg></span><!-- Saily: the tracked link carries coupon=quid, which applies 10% off new eSIM purchases automatically. Keep the link exactly. Not student-only, no expiry. --><span class="d">10% off new eSIM purchases. The discount applies automatically through this link.</span><span class="disc">Quid may earn a commission if you buy through this link.</span></a></li>
       </ul>
     </article>
     <script>document.querySelectorAll('template[data-flag]').forEach(function(t){ if((window.QUID_FLAGS||{})[t.dataset.flag]) t.replaceWith(t.content.cloneNode(true)); });</script>
