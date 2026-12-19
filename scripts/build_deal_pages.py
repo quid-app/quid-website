@@ -36,34 +36,34 @@ PLAIN = {
 }
 
 # Cards built behind a flag in deals.html stay behind the same flag here.
-FLAGGED = {"optimum-nutrition": "showOptimumNutrition", "nordvpn": "showNordVPN"}
+FLAGGED = {"optimum-nutrition": "showOptimumNutrition", "surfshark": "showSurfshark"}
 
 CATEGORIES = [
     {
         "slug": "sims-and-esims", "h1": "SIM and eSIM deals",
         "title": "SIM and eSIM deals for international students in the UK | Quid",
-        "description": "UK SIM-only plans and travel eSIMs for international students: O2, EE, Lyca Mobile, Lebara, 1pMobile, Airalo, Saily, Breeze and Simvito.",
+        "description": "UK SIM-only plans and travel eSIMs for international students: O2, EE, Lyca Mobile, Lebara, 1pMobile, Airalo, Saily, Sim Local, Breeze and Simvito.",
         "intro": "A UK phone number is one of the first things you need after landing: banks, GP surgeries, landlords and delivery apps all ask for one. "
                  "These are UK SIM-only plans that work without a contract or a UK credit history, and travel eSIMs for trips home or around Europe, "
                  "which you can set up on your phone before you fly.",
-        "sections": [(None, ["o2", "ee", "lyca-mobile", "lebara", "1pmobile", "airalo", "saily", "breeze", "simvito"])],
+        "sections": [(None, ["o2", "ee", "lyca-mobile", "lebara", "1pmobile", "airalo", "saily", "sim-local", "breeze", "simvito"])],
     },
     {
         "slug": "tech-and-mobile", "h1": "Tech and mobile deals",
         "title": "Tech and mobile deals for international students in the UK | Quid",
-        "description": "Laptops, accessories and phone plans for international students studying in the UK.",
+        "description": "Laptops, monitors, accessories and phone plans for international students studying in the UK.",
         "intro": "Studying in the UK usually means a laptop you rely on every day, a phone plan that works from day one, and a lot of time on public Wi-Fi in "
                  "libraries, halls and cafés. These are the tech, security and phone offers we list for international students.",
-        "sections": [("Laptops, accessories and security", ["samsung-uk", "acer", "logitech", "nordvpn"]), ("Phones and plans", ["o2", "ee"])],
+        "sections": [("Laptops, accessories and security", ["samsung-uk", "samsung-uk-odyssey", "acer", "logitech", "surfshark"]), ("Phones and plans", ["o2", "ee"])],
     },
     {
         "slug": "travel", "h1": "Travel deals",
         "title": "Travel deals for international students in the UK | Quid",
-        "description": "Railcard, hostels, hotels and flights for international students in the UK, plus Airalo and Saily travel eSIMs for trips abroad.",
+        "description": "Railcard, TransPennine Express, hostels, hotels and flights for international students in the UK, plus Airalo and Saily travel eSIMs for trips abroad.",
         "intro": "Most international students travel more than they expected: trains to other UK cities, weekends in Europe and flights home at the end of term. "
                  "A Railcard cuts eligible rail fares, and the booking sites below cover hostels, hotels and flights. For data abroad, Airalo and Saily sell "
                  "travel eSIMs you install before you leave, so you avoid roaming charges on your UK plan.",
-        "sections": [("Getting around and places to stay", ["railcard", "hostelworld", "lastminute-com"]),
+        "sections": [("Getting around and places to stay", ["railcard", "transpennine-express", "hostelworld", "lastminute-com"]),
                      ("Travel eSIMs: Airalo and Saily", ["airalo", "saily"])],
     },
     {
