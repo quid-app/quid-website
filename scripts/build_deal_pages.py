@@ -38,7 +38,7 @@ PLAIN = {
 # Cards built behind a flag in deals.html stay behind the same flag here.
 # Remitly is a local-only preview: showRemitly is false and can only be
 # switched on at localhost (see the flags script in deals.html).
-FLAGGED = {"optimum-nutrition": "showOptimumNutrition", "remitly": "showRemitly"}
+FLAGGED = {"optimum-nutrition": "showOptimumNutrition", "remitly": "showRemitly", "virgin-media": "showVirginMedia"}
 
 CATEGORIES = [
     {
