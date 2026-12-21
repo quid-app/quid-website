@@ -489,6 +489,8 @@ main[hidden],.view[hidden]{display:none}
 .dhead span{font-family:var(--mono);font-size:12px;color:var(--mut)}
 .dcat h2{font-family:var(--head);font-weight:600;font-size:clamp(24px,2.3vw,32px);letter-spacing:-.03em;line-height:1.05}
 .dcat .card-sub{color:var(--mut);margin-top:8px;font-size:15px}
+.dcat h3.dsub{font-family:var(--head);font-weight:600;font-size:17px;letter-spacing:-.01em;margin-top:26px;color:var(--mut)}
+.dcat h3.dsub+.deal-list{margin-top:10px}
 .deal-list{list-style:none;margin:22px 0 0;padding:0}
 .deal-list>li{border-top:1px solid var(--rule)}
 .deal-link{display:block;padding:16px 0;text-decoration:none}
@@ -1242,7 +1244,7 @@ gtag('js',new Date());gtag('config','G-NHKZQNR4QR',{anonymize_ip:true,send_page_
   </div>
 </header>
 <main id="main">
-<script>/* Flags for content that is built but not shown yet. */ window.QUID_FLAGS={ showOptimumNutrition:true, showTechPrivacy:false };</script>
+<script>/* Flags for content that is built but not shown yet. */ window.QUID_FLAGS={ showOptimumNutrition:true, showTechPrivacy:false, showRemitly:false }; /* Remitly: local preview only, never on the live site. */ if(/^(localhost|127\.0\.0\.1)$/.test(location.hostname) && /[?&]preview=remitly\b/.test(location.search)) window.QUID_FLAGS.showRemitly=true;</script>
   <section class="sec vh" data-theme="dark"><div class="wrap">
     <p class="kick rev"><a href="/deals">Deals</a></p>
     <h1 class="h1 rev">SIM and eSIM deals</h1>
@@ -1267,7 +1269,7 @@ gtag('js',new Date());gtag('config','G-NHKZQNR4QR',{anonymize_ip:true,send_page_
       </ul>
     </article>
     <script>document.querySelectorAll('template[data-flag]').forEach(function(t){ if((window.QUID_FLAGS||{})[t.dataset.flag]) t.replaceWith(t.content.cloneNode(true)); });</script>
-    <p class="dall"><a href="/deals">All deals<svg class="i"><use href="#i-up"/></svg></a> <a href="/deals/tech-and-mobile">Tech and mobile deals<svg class="i"><use href="#i-up"/></svg></a> <a href="/deals/travel">Travel deals<svg class="i"><use href="#i-up"/></svg></a> <a href="/deals/fitness">Health and fitness deals<svg class="i"><use href="#i-up"/></svg></a> <a href="/deals/food">Food and going out<svg class="i"><use href="#i-up"/></svg></a> <a href="/deals/fashion">Fashion deals<svg class="i"><use href="#i-up"/></svg></a> <a href="/deals/banking">Banking for international students<svg class="i"><use href="#i-up"/></svg></a></p>
+    <p class="dall"><a href="/deals">All deals<svg class="i"><use href="#i-up"/></svg></a> <a href="/deals/tech-and-mobile">Tech and mobile deals<svg class="i"><use href="#i-up"/></svg></a> <a href="/deals/travel">Travel and tickets<svg class="i"><use href="#i-up"/></svg></a> <a href="/deals/fitness">Health and fitness deals<svg class="i"><use href="#i-up"/></svg></a> <a href="/deals/food">Food deals<svg class="i"><use href="#i-up"/></svg></a> <a href="/deals/fashion">Fashion deals<svg class="i"><use href="#i-up"/></svg></a> <a href="/deals/banking">Banking for international students<svg class="i"><use href="#i-up"/></svg></a></p>
   </div></section>
   <section class="sec cta" data-theme="lime"><div class="wrap split">
     <h2 class="h2 rev">Your UK move, <em>minus the panic.</em></h2>

@@ -36,7 +36,9 @@ PLAIN = {
 }
 
 # Cards built behind a flag in deals.html stay behind the same flag here.
-FLAGGED = {"optimum-nutrition": "showOptimumNutrition"}
+# Remitly is a local-only preview: showRemitly is false and can only be
+# switched on at localhost (see the flags script in deals.html).
+FLAGGED = {"optimum-nutrition": "showOptimumNutrition", "remitly": "showRemitly"}
 
 CATEGORIES = [
     {
@@ -57,15 +59,17 @@ CATEGORIES = [
         "sections": [("Security, laptops and accessories", ["surfshark", "samsung-uk", "samsung-uk-odyssey", "acer", "logitech"]), ("Phones and plans", ["o2", "ee"])],
     },
     {
-        "slug": "travel", "h1": "Travel deals",
-        "title": "Travel deals for international students in the UK | Quid",
-        "description": "Railcard, TransPennine Express, hostels, hotels and flights for international students in the UK, plus Airalo and Saily travel eSIMs for trips abroad.",
+        "slug": "travel", "h1": "Travel and tickets",
+        "title": "Travel and ticket deals for international students in the UK | Quid",
+        "description": "Railcard, TransPennine Express, hostels, hotels, flights and theatre tickets for international students in the UK, plus Airalo and Saily travel eSIMs for trips abroad.",
         "intro": "Most international students travel more than they expected: trains to other UK cities, weekends in Europe and flights home at the end of term. "
                  "A Railcard cuts eligible rail fares, and the booking sites below cover hostels, hotels and flights. For data abroad, Airalo and Saily sell "
-                 "travel eSIMs you install before you leave, so you avoid roaming charges on your UK plan.",
+                 "travel eSIMs you install before you leave, so you avoid roaming charges on your UK plan. "
+                 "For nights out, Theatre Tickets Direct sells tickets for London and touring shows.",
         "sections": [("Getting around and places to stay", ["railcard", "transpennine-express", "hostelworld", "lastminute-com"]),
                      ("Travel eSIMs: Airalo and Saily", ["airalo", "saily"]),
-                     ("Staying connected abroad", ["surfshark"])],
+                     ("Staying connected abroad", ["surfshark"]),
+                     ("Going out", ["theatre-tickets-direct"])],
     },
     {
         "slug": "fitness", "h1": "Health and fitness deals",
@@ -76,13 +80,13 @@ CATEGORIES = [
         "sections": [(None, ["holland-and-barrett", "myprotein", "optimum-nutrition", "boots"])],
     },
     {
-        "slug": "food", "h1": "Food and going out",
-        "title": "Food and going out for international students in the UK | Quid",
-        "description": "Food and going out for international students in the UK: Deliveroo, surplus-food apps, supermarket loyalty cards and theatre tickets.",
+        "slug": "food", "h1": "Food deals",
+        "title": "Food deals for international students in the UK | Quid",
+        "description": "Food for international students in the UK: Deliveroo, surplus-food apps and supermarket loyalty cards.",
         "intro": "Food is one of the biggest weekly costs for students in the UK, and one of the easiest to bring down. Surplus-food apps and supermarket "
-                 "loyalty cards are free to use and save money every week. The surplus-food and supermarket links on this page are not partner links. For nights out, "
-                 "Theatre Tickets Direct sells tickets for London and touring shows.",
-        "sections": [("Takeaway", ["deliveroo"]), ("Spend less on food", ["too-good-to-go", "tesco-clubcard", "olio"]), ("Going out", ["theatre-tickets-direct"])],
+                 "loyalty cards are free to use and save money every week. The surplus-food and supermarket links on this page are not partner links. "
+                 "Theatre tickets are now on the travel and tickets page.",
+        "sections": [("Takeaway", ["deliveroo"]), ("Spend less on food", ["too-good-to-go", "tesco-clubcard", "olio"])],
     },
     {
         "slug": "fashion", "h1": "Fashion deals",
@@ -99,7 +103,8 @@ CATEGORIES = [
         "intro": "Opening a UK bank account is often the hardest early task for an international student: many banks ask for proof of a UK address or a "
                  "credit history you do not have yet. The Quid app lists accounts that work for students without UK credit history, and explains what each "
                  "one asks for. Banking offers are shown inside the app rather than on this page.",
-        "sections": [],
+        # Remitly first when it is switched on (local preview only for now).
+        "sections": [("Sending money abroad", ["remitly"])],
         "inapp": True,
     },
 ]
@@ -167,13 +172,21 @@ def page(src: str, c: dict, cards: dict[str, str]) -> str:
         '  <section class="sec" data-theme="dark" style="padding-top:0"><div class="wrap cat-list">',
     ]
     for title, ids in c["sections"]:
-        parts.append('    <article class="dcat rev" style="margin-bottom:14px">')
+        # A section whose cards all sit behind one flag is wrapped in that flag
+        # whole, so it never shows as an empty box while the flag is off.
+        flags = {FLAGGED.get(k) for k in ids}
+        whole = flags.pop() if len(flags) == 1 and None not in flags else None
+        sec = ['    <article class="dcat rev" style="margin-bottom:14px">']
         if title:
-            parts.append(f'      <h2>{html.escape(title)}</h2>')
-        parts.append('      <ul class="deal-list" data-all>')
-        parts += ["        " + card(k, cards) for k in ids]
-        parts.append("      </ul>")
-        parts.append("    </article>")
+            sec.append(f'      <h2>{html.escape(title)}</h2>')
+        sec.append('      <ul class="deal-list" data-all>')
+        sec += ["        " + (cards[k] if whole else card(k, cards)) for k in ids]
+        sec.append("      </ul>")
+        sec.append("    </article>")
+        if whole:
+            sec[0] = f'    <template data-flag="{whole}">' + sec[0].lstrip()
+            sec[-1] = sec[-1] + "</template>"
+        parts += sec
     if c.get("inapp"):
         parts.append(f'    <article class="dcat rev"><h2>Banking offers are in the app</h2><p class="card-sub">Open the Deals tab in Quid to see accounts that work for students without UK credit history.</p><a class="inapp" href="{APP_LINK}" target="_blank" rel="noopener">See these offers in the app {ARROW}</a></article>')
     parts.append("    <script>document.querySelectorAll('template[data-flag]').forEach(function(t){ if((window.QUID_FLAGS||{})[t.dataset.flag]) t.replaceWith(t.content.cloneNode(true)); });</script>")
