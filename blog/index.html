@@ -1132,6 +1132,23 @@ a.inapp svg{color:var(--lime);font-size:16px}
   .nav .logo::after{content:"";position:absolute;inset:-12px -10px}
   input,select,textarea{font-size:16px!important}
 }
+
+/* ---------- footer on phones: brand, then Product and Legal side by side, then contact ---------- */
+@media (max-width:760px){
+  footer{padding-top:44px;padding-bottom:28px}
+  .fgrid{grid-template-columns:1fr 1fr!important;gap:32px 20px!important;padding-bottom:8px!important}
+  .fgrid>div:first-child{grid-column:1/-1}
+  .fgrid>div:first-child .logo{height:32px}
+  .fgrid>div:first-child p{margin-top:12px!important;max-width:none!important}
+  .fgrid>div:nth-child(2){order:2}
+  .fgrid>div:nth-child(4){order:3}
+  .fgrid>.fcontact{order:4;grid-column:1/-1;padding-top:28px;border-top:1px solid var(--line)}
+  footer h4{margin-bottom:6px}
+  footer ul a{padding:9px 0}
+  .wordmark{margin:36px 0 0!important}
+  .fdisc{margin-top:24px!important;padding-bottom:20px}
+  .legal{padding-top:20px}
+}
 </style>
 <!-- ga4-consent -->
 <script>
