@@ -37,6 +37,17 @@ Not built: Android, tuition payment, guarantor, anything bank-connected. Quid is
 5. Look at the pages already ranking for the question. If they answer it as well as this post could, pick another topic or find the angle they miss (see Originality).
 6. Write down, in the commit message, the target search phrase and why now.
 
+## Research depth: find the gap before writing
+
+Thin research gives a post that repeats what already ranks. Do this before drafting, with the search and scrape tools in the session:
+
+1. Read the top five pages ranking for the target phrase in full, not just their snippets. Note what each covers, and what all of them miss, leave vague or get out of date. That gap is the post's angle.
+2. Collect the follow-up questions students actually ask: "People also ask", plus at least five Reddit or The Student Room threads on the topic. Note the questions the ranking pages do not answer. Questions only, never facts.
+3. Go past the first official page. Follow each primary source down to the detailed guidance, fee table, eligibility rules or form behind the summary page. Open at least five primary source pages, from three or more organisations where the topic allows.
+4. Check the student's side of it where it matters: what is different on a Student visa, in the first weeks without a UK address or credit history, or when money comes from India or China. Primary sources only.
+5. AI-written answers and summaries from any search or research tool are leads to sources. They are never sources. Every fact still goes through the Facts rule below.
+6. Write the gap and the angle in the commit message, next to the target search phrase. If the research finds no gap worth filling, change topic.
+
 ## Facts: the rule that cannot bend
 
 Posts publish without human review, so nothing goes out unverified.
