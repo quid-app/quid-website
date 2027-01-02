@@ -34,7 +34,8 @@ Not built: Android, tuition payment, guarantor, anything bank-connected. Quid is
 2. Research what students are searching and asking now, from public sources: Google results and "People also ask" for international-student queries, Reddit and The Student Room threads, UKCISA, university international-student pages, GOV.UK news. Use forums only to find questions, never as a source of facts.
 3. Prefer questions with a clear, checkable answer and a seasonal reason to publish now (January intake, council tax bills in spring, summer work hours, September arrivals, Graduate route deadlines).
 4. Keep a spread across Money, Paperwork, and Phone and travel. Check the topics of the last four posts and pick a different one.
-5. Write down, in the commit message, the target search phrase and why now.
+5. Look at the pages already ranking for the question. If they answer it as well as this post could, pick another topic or find the angle they miss (see Originality).
+6. Write down, in the commit message, the target search phrase and why now.
 
 ## Facts: the rule that cannot bend
 
@@ -49,6 +50,20 @@ Posts publish without human review, so nothing goes out unverified.
 - After drafting, do a second pass with fresh eyes: go through the post claim by claim and re-open the source for each one. Fix or cut anything that does not match exactly.
 - If two primary sources disagree, cut the claim.
 - Publishing one post instead of none is fine. Publishing nothing is better than publishing something unverified.
+
+## Originality: citing is not enough
+
+Citing a source does not make a post original. Google rates pages that only restate other pages as low quality, whether or not they credit the source. Sources are the evidence. They are not the post.
+
+Every post must give the reader at least one thing no single source page gives:
+- One joined-up answer from several primary sources that a student would otherwise have to piece together: the order to do things in, what depends on what, what it costs in total.
+- A worked example in pounds for a realistic student case, with the sum shown, using only verified figures.
+- The international-student angle the official page leaves out: what changes on a Student visa, or without a UK address, credit history or NI number.
+- A comparison or table built for this post from the providers' own pages.
+
+Test before publishing: take out every sentence that only restates a source. If nothing useful is left, the post is not ready. Add the missing piece or pick another topic.
+
+Never fake originality. No made-up student stories, quotes, survey results or "we tested" claims. Quid's own data or the founders' experience goes in only when it has been supplied for that post.
 
 ## Writing
 
